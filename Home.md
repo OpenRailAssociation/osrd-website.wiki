@@ -6,6 +6,6 @@
 
 ## OpenData
 
-Inventaire des ressources ferroviaires opendata internationales
+[Inventaire des ressources ferroviaires opendata internationales|Inventaire-ressources-opendata]
 
 Exemples d'exploitations des données opendata (applications, cartes, etc.)
