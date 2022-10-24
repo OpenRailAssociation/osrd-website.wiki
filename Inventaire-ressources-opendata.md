@@ -11,5 +11,6 @@ _Merci de mettre des liens si possible et de trier les ressources par ordre alph
 ## 🇫🇷 France
 ### 🎢 Infrastructure
 ### 🚄 Matériel
+- [[Nombre de matériel par catégorie|https://ressources.data.sncf.com/explore/dataset/nombre-de-materiels-roulants-sncf-voyageurs-exploitables-par-serie-activite/table/]] : liste des catégories de matériel (locomotives, autorails, automoteurs, voitures) des 4 activités de **SNCF Voyageurs** 
 ### 🏫 Transporteur
 ### ⏲ Temps-réel
