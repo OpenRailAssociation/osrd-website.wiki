@@ -2,7 +2,7 @@ Il s'agît de constituer un inventaire des données et ressources opendata dispo
 
 Les données sont idéalement triées par type : infrastructure, matériel, transporteur, temps-réel.
 
-Merci de mettre des liens si possible !
+_Merci de mettre des liens si possible et de trier les ressources par ordre alphabétique._
 
 ## France
 ### Infrastructure
