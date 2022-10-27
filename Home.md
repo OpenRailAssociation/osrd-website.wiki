@@ -8,4 +8,4 @@
 
 [[Inventaire des ressources ferroviaires opendata internationales|Inventaire-ressources-opendata]]
 
-Exemples d'exploitation des données opendata (applications, cartes, etc.)
+[Exemples d'exploitation des données opendata (applications, cartes, etc.)](https://github.com/DGEXSolutions/osrd-website/wiki/Exemples-d'exploitation-des-donn%C3%A9es-opendata)
