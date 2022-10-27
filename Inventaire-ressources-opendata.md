@@ -12,30 +12,39 @@
 ## 🎢 Infrastructure — [données](https://data.sncf.com/explore/?sort=modified&refine.publisher=SNCF+R%C3%A9seau)
 - Accès à la voie
 - Antennes GSM-R
+- Armement des voies
 - Chantiers
+- Circuits de voie (objets ponctuels)
 - Courbes des voies
+- Déclivités
 - Électrification
 - Équipement KVB
 - Équipement Radio sol-train
 - Gabarits (à la ligne)
 - Gares (pas de trigramme)
+- Installations terminales embranchées (ITE)
 - Lignes
-- Mode de cantonnement () la ligne)
+- Mode de cantonnement (à la ligne)
+- Ouvrages en terre
 - Passages souterrains
 - Passerelles
 - Ponts (rail & route)
 - Quais **(non linéaires : point de départ et longueur : souvent faux, se croisent et ne sont pas placés au bon endroit)**
-- Régime d'exploitation
+- Régime d'exploitation (ex: voie unique, banalisée, double voie, IPCS, etc.)
 - Signalisation **(à la voie : sans le contenu des signaux & pancartes, sans identification, sans états possibles)**
 - Sous-stations électriques
+- Traversées des voies par le public (passage planchéiés)
+- Triages
 - Tunnels **(à la ligne : non linéaires : point de départ et longueur)**
 - Passages à niveau (à la ligne)
 - Vitesses limites (à la ligne)
 - Voies **(sans voies de service)**
 
-## 🚄 Matériel
-- Catégories de matériel (locomotives, autorails, automoteurs, voitures) des 4 activités de **SNCF Voyageurs** 
-## 🏫 Transporteur
+## 🚄 Matériel — [données](https://data.sncf.com/explore/dataset/nombre-de-materiels-roulants-sncf-voyageurs-exploitables-par-serie-activite/table/)
+- Catégories de matériel (locomotives, autorails, automoteurs, voitures) des 4 activités de **SNCF Voyageurs**
+
+## 🏫 Transporteur — [données](https://data.sncf.com/explore/?sort=modified&refine.publisher=SNCF+Voyageurs)
 - Horaires des trains théorique
+
 ## ⏲ Temps-réel
 - 
