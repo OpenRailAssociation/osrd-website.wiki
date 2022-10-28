@@ -1,1 +1,1 @@
-If you're looking for OSRD opendata's wiki, go <https://github.com/DGEXSolutions/osrd-opendata/wiki> ;)
+If you're looking for OSRD opendata's wiki, go <https://github.com/DGEXSolutions/osrd-opendata/wiki> !
